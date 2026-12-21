@@ -1,0 +1,5 @@
+{
+  "specsDir": "docs/specs",
+  "draftStatus": { "enabled": false },
+  "features": { "dependencyGraph": true }
+}
