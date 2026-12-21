@@ -35,7 +35,7 @@ codex plugin add nousfield-probe@nf-test
 codex plugin list -m nf-test --json
 ~~~
 
-В новом чате выберите навык `nousfield-probe:read-marker` из списка навыков и отправьте только запрос «Прочитай контрольную метку и верни только её содержимое». В других клиентах выбирайте `read-marker` с учётом их пространства имён. В OpenCode подключайте путь к каталогу `skills/` клона.
+В новом чате выберите навык `nousfield-probe:read-marker` из списка навыков и отправьте только запрос «Прочитай контрольную метку и верни только её содержимое». В других клиентах выбирайте `read-marker` с учётом их пространства имён.
 
 Затем выполните `git -C probe-client switch --detach probe-b`, повторите установку через `codex plugin add nousfield-probe@nf-test` и вызов в новом чате. Аналогично вернитесь к `probe-a`. В конце выполните `codex plugin remove nousfield-probe@nf-test` и проверьте отсутствие навыка. Зафиксируйте результаты по E15.
 

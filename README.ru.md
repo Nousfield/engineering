@@ -9,14 +9,14 @@
 
 <p align="center">
   <a href="#что-упускает-проверка-восстановления">Пример</a> ·
-  <a href="#четыре-навыка-в-планах">Навыки</a> ·
+  <a href="#четыре-навыка">Навыки</a> ·
   <a href="#проверка-совместимости">Совместимость</a> ·
   <a href="docs/README.md">Документация</a> ·
   <a href="LICENSE">MIT</a> ·
   <a href="README.md">English</a>
 </p>
 
-> **Проектирование MVP** · Доступен [пробный комплект](docs/specs/001-skill-contract/probe.md) для проверки совместимости. Четыре продуктовых навыка ещё не реализованы.
+> **0.1.0-alpha.1** · Предварительная версия для установки из Git. Приёмка MVP продолжается.
 
 ## Что упускает проверка восстановления
 
@@ -35,7 +35,27 @@
 
 Пример основан на [сценарии приёмки E06](docs/acceptance.md). Для опечатки в справке достаточно локальной проверки. При восстановлении есть риск потери данных, поэтому условия отказа нужно описать заранее.
 
-## Четыре навыка в планах
+## Установка
+
+**Codex CLI**
+
+~~~sh
+codex plugin marketplace add https://github.com/Nousfield/engineering.git
+codex plugin add nousfield-engineering@nousfield
+~~~
+
+**Claude Code** (проверка ожидается)
+
+~~~sh
+claude plugin marketplace add https://github.com/Nousfield/engineering.git
+claude plugin install nousfield-engineering@nousfield
+~~~
+
+**MiniMax Code** — в Import from a Git repository укажите `https://github.com/Nousfield/engineering.git`.
+
+В новом чате выберите `spec-design` и попросите «Проверь критерий восстановления: архив распакован. Предложи проверку, которая обнаружит потерю данных». Менять проект для этого не требуется.
+
+## Четыре навыка
 
 Начните с вопроса, который важен для вашей задачи. Каждый навык можно будет вызвать отдельно.
 
@@ -50,7 +70,7 @@
 
 [Инструкция](docs/specs/001-skill-contract/probe.md) описывает проверку тестового плагина в изолированном профиле. Цель — прочитать метку A, обновиться до B, откатиться к A и удалить навык, сохранив тестовый проект без изменений.
 
-[План подключения](docs/distribution.md) предусматривает Agent Plugins 1.0 из Git для Codex, Claude Code и MiniMax Code. Для OpenCode планируем прямое подключение локального каталога навыков. Результаты для Codex собраны в [протоколе проверки](docs/specs/007-codex-plugin/README.md). Совместимость со всеми четырьмя клиентами пока не подтверждена.
+Статус проверок пробного комплекта — [Codex](docs/specs/007-codex-plugin/README.md) и [MiniMax](docs/specs/011-minimax-plugin/README.md). Полная совместимость продуктовой версии с тремя клиентами ещё не подтверждена.
 
 ## Навигация
 

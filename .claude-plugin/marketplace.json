@@ -1,0 +1,14 @@
+{
+  "name": "nousfield",
+  "owner": {
+    "name": "Nousfield"
+  },
+  "plugins": [
+    {
+      "name": "nousfield-engineering",
+      "source": "./",
+      "description": "Plan software changes with repository context, precise specifications, technical designs and test plans.",
+      "version": "0.1.0-alpha.1"
+    }
+  ]
+}

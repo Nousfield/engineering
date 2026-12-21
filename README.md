@@ -9,14 +9,14 @@
 
 <p align="center">
   <a href="#a-restore-that-passes-the-wrong-test">Example</a> ·
-  <a href="#four-planned-skills">Skills</a> ·
+  <a href="#four-skills">Skills</a> ·
   <a href="#compatibility-probe">Compatibility</a> ·
   <a href="docs/README.md">Docs</a> ·
   <a href="LICENSE">MIT</a> ·
   <a href="README.ru.md">Русский</a>
 </p>
 
-> **MVP design** · The [compatibility probe](docs/specs/001-skill-contract/probe.md) is available for testing. The four product skills are still in design.
+> **0.1.0-alpha.1** · Git preview. Full MVP acceptance is still in progress.
 
 ## A restore that passes the wrong test
 
@@ -35,7 +35,27 @@ Here’s a handoff another engineer can verify independently.
 
 This example adapts [acceptance scenario E06](docs/acceptance.md). A typo in a help message only needs a quick local check. A restore operation needs explicit failure cases because it can destroy data.
 
-## Four planned skills
+## Installation
+
+**Codex CLI**
+
+~~~sh
+codex plugin marketplace add https://github.com/Nousfield/engineering.git
+codex plugin add nousfield-engineering@nousfield
+~~~
+
+**Claude Code** (pending verification)
+
+~~~sh
+claude plugin marketplace add https://github.com/Nousfield/engineering.git
+claude plugin install nousfield-engineering@nousfield
+~~~
+
+**MiniMax Code** — use Import from a Git repository with `https://github.com/Nousfield/engineering.git`.
+
+In a new chat, select `spec-design` and ask “Review this restore criterion: the archive unpacked. Which check would detect data loss?” No project changes are needed.
+
+## Four skills
 
 Start with the question that matters for the change. Each skill is designed to work independently.
 
@@ -50,7 +70,7 @@ Start with the question that matters for the change. Each skill is designed to w
 
 The [probe guide](docs/specs/001-skill-contract/probe.md) walks through a small test plugin in an isolated profile. The goal is to read marker A, upgrade to B, roll back to A and remove the skill without changing the test project.
 
-The [distribution plan](docs/distribution.md) targets Agent Plugins 1.0 via Git for Codex, Claude Code and MiniMax Code, and a local skills directory for OpenCode. See the [Codex test notes](docs/specs/007-codex-plugin/README.md) for progress. Compatibility across all four clients remains unverified.
+See the probe results for [Codex](docs/specs/007-codex-plugin/README.md) and [MiniMax](docs/specs/011-minimax-plugin/README.md). Full compatibility of this preview across all three clients remains unverified.
 
 ## Project guide
 
