@@ -9,14 +9,14 @@
 
 <p align="center">
   <a href="#a-restore-that-passes-the-wrong-test">Example</a> ·
-  <a href="#four-skills">Skills</a> ·
+  <a href="#seven-skills">Skills</a> ·
   <a href="#compatibility-probe">Compatibility</a> ·
   <a href="docs/README.md">Docs</a> ·
   <a href="LICENSE">MIT</a> ·
   <a href="README.ru.md">Русский</a>
 </p>
 
-> **0.1.0-alpha.1** · Git preview. Full MVP acceptance is still in progress.
+> **0.1.0-alpha.2** · Preview with seven skills. Acceptance testing is ongoing.
 
 ## A restore that passes the wrong test
 
@@ -55,12 +55,15 @@ claude plugin install nousfield-engineering@nousfield
 
 In a new chat, select `spec-design` and ask “Review this restore criterion: the archive unpacked. Which check would detect data loss?” No project changes are needed.
 
-## Four skills
+## Seven skills
 
-Start with the question that matters for the change. Each skill is designed to work independently.
+Start with the question that matters for the change. Use any skill independently. For a multi-stage request, start with engineering-workflow.
 
 | Question | Skill | Expected result |
 | --- | --- | --- |
+| Where do we start and stop? | [`engineering-workflow`](docs/capabilities.md#engineering-workflow) | A route matched to risk and the requested outcome. |
+| What can users rely on? | [`product-design`](docs/capabilities.md#product-design) | A concrete journey, boundaries and open decisions. |
+| Which choice affects other components? | [`architecture-design`](docs/capabilities.md#architecture-design) | Ownership, shared contracts and trade-offs. |
 | What does this project already require? | [`project-init`](docs/capabilities.md#project-init) | A map of local rules, checks and gaps. |
 | What counts as done? | [`spec-design`](docs/capabilities.md#spec-design) | Scope, decisions, open questions and observable acceptance criteria. |
 | What happens if the operation fails halfway? | [`technical-design`](docs/capabilities.md#technical-design) | State transitions, recovery rules and ownership of each decision. |

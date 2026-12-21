@@ -15,6 +15,10 @@ Read the closest instructions, task format, canonical behavior and relevant test
 
 Use the highest relevant consequence. If evidence is missing, identify the specific uncertainty. Look up answers in project material first. Ask only for decisions that affect scope or correctness. Continue with independent parts and label reversible assumptions.
 
+## Check the starting point
+
+If the user-visible rule is ambiguous, show two concrete outcomes and isolate the decision before specifying dependent work. If a shared interface is unsettled, identify its owner and consumers. Leave independent work actionable. Existing decisions need only a reference. A low-risk task may skip both steps.
+
 ## Write or challenge the task
 
 Identify the actor, desired outcome and what must remain unchanged. Link decisions to their sources. Distinguish accepted decisions, proposals and blockers. Preserve the user's intent without inventing infrastructure or objectives.
@@ -23,4 +27,4 @@ For each important requirement, give the initial state, action and observable ou
 
 For parallel work, give each task one deliverable, owned paths or interfaces, prerequisites and a check. Put a shared contract before its consumers and joint verification after them. Verify the graph has no cycles and no simultaneous owners of the same edit. Identify independent work explicitly.
 
-Finish with a handoff check. Could someone without this chat identify what to implement, what to preserve, which decisions remain open and how to falsify success? Remove empty sections. Do not mark unrun criteria as passed.
+Finish with a handoff check. Could someone without this chat identify what to implement, what to preserve, which decisions remain open and how to falsify success? Remove empty sections. For critical work, hand off a concrete counterexample for a pre-code check, plus the unresolved mechanism for technical design. Distinguish ready to implement from accepted. Do not mark unrun criteria as passed.

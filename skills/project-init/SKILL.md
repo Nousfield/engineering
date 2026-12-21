@@ -12,4 +12,6 @@ Start from the user's task and target directory. Work read-only for orientation,
 3. Return a short handoff: where to start, which rules apply, what to run (including working directory and prerequisites), and the most consequential gap. Label checks as documented, inferred or actually run with outcome. Run checks only within the requested scope. In an empty project, report what is unknown and propose the smallest next decision. Do not invent a stack or scaffold.
 4. For requested setup, reuse the project's existing entry point. Link to authoritative pages instead of copying them. Preserve nested rules and unrelated edits. Do not install tools, enable hooks or change global configuration as a side effect of writing guidance.
 
+Identify the earliest missing input for the requested outcome. A new idea may need a user-visible example. A mature service with a failing test can start at reproduction. Link to existing decisions and skip setup that already works. Stop at the map if the request was orientation only.
+
 For a setup edit, verify each added link and compare the proposed result against the edited files a second time. The second pass should produce no diff. Report changed paths, unverified assumptions and any remaining conflict. A local onboarding request needs no separate report file.

@@ -7,8 +7,8 @@
     {
       "name": "nousfield-engineering",
       "source": "./",
-      "description": "Plan software changes with repository context, precise specifications, technical designs and test plans.",
-      "version": "0.1.0-alpha.1"
+      "description": "Choose a proportionate engineering workflow, clarify product and architecture decisions, and design verifiable changes from idea to delivery.",
+      "version": "0.1.0-alpha.2"
     }
   ]
 }
